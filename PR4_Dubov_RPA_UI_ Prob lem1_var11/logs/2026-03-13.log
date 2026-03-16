@@ -1,0 +1,4 @@
+2026-03-13T16:31:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_ Prob lem1_var11\process\Процесс 1.json
+2026-03-13T16:31:48+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_ Prob lem1_var11\resource\fc83e8c8-aa1a-4b2d-b83f-af579a4672fa\pilot_548.py
+2026-03-13T16:31:57+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_ Prob lem1_var11\resource\fc83e8c8-aa1a-4b2d-b83f-af579a4672fa\pilot_548.py
+2026-03-13T16:31:58+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_ Prob lem1_var11\process\Процесс 1.json

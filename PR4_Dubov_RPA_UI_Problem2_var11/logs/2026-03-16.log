@@ -1,0 +1,163 @@
+2026-03-16T16:56:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T16:56:14+0300 Окно выполнения: Процесс 1: ERROR:  ["stderr:","  File \"C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR4_Dubov_RPA_UI_Problem2_var11\\resource\\da994806-5e7c-433e-9f0a-e33bf05b229b\\mecha_76.py\", line 145\r\n    csv_tools.create_csv('',',','utf-8',,block_text=\"Создать csv-файл\",window_log=True, current_language=\"ru\")\r\n                                        ^\r\nSyntaxError: invalid syntax\r\n"]
+2026-03-16T16:56:17+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T16:56:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T16:56:23+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\77ba2452-a8de-4634-98b2-85ed8af204ae\mecha_76.py
+2026-03-16T16:56:48+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\77ba2452-a8de-4634-98b2-85ed8af204ae\mecha_76.py Ошибка: 'participant_name'
+2026-03-16T16:56:48+0300 Окно выполнения: Процесс 1: ERROR:  ["'participant_name'"]
+2026-03-16T16:56:51+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:02:10+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:02:15+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\57ab62f8-d277-48ed-a9bb-03c4ab6f9355\mecha_76.py
+2026-03-16T17:03:06+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\57ab62f8-d277-48ed-a9bb-03c4ab6f9355\mecha_76.py
+2026-03-16T17:03:08+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:05:33+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:05:35+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\16a789d4-3697-4809-bfbe-15df4bf61903\mecha_76.py
+2026-03-16T17:05:58+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\16a789d4-3697-4809-bfbe-15df4bf61903\mecha_76.py Ошибка: 'participant_name'
+2026-03-16T17:05:58+0300 Окно выполнения: Процесс 1: ERROR:  ["'participant_name'"]
+2026-03-16T17:06:00+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:06:01+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:06:04+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\6a18a96e-84d3-4647-af07-7c47823933a2\mecha_76.py
+2026-03-16T17:06:44+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\6a18a96e-84d3-4647-af07-7c47823933a2\mecha_76.py Ошибка: 'participant_name'
+2026-03-16T17:06:44+0300 Окно выполнения: Процесс 1: ERROR:  ["'participant_name'"]
+2026-03-16T17:06:47+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:16:37+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:16:41+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\3efc717c-c373-4fde-bbd1-ad8dc74c8388\mecha_76.py
+2026-03-16T17:16:57+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\3efc717c-c373-4fde-bbd1-ad8dc74c8388\mecha_76.py
+2026-03-16T17:16:59+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:17:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:17:15+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\9c32d2f0-d6b0-4000-901c-e27e68f5385c\mecha_76.py
+2026-03-16T17:17:31+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\9c32d2f0-d6b0-4000-901c-e27e68f5385c\mecha_76.py
+2026-03-16T17:17:33+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:18:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:18:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\98037288-f923-47fa-86cb-916aed2f296f\mecha_76.py
+2026-03-16T17:19:15+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\98037288-f923-47fa-86cb-916aed2f296f\mecha_76.py
+2026-03-16T17:19:16+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:19:33+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:19:35+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\753b4681-a9b4-4883-99c7-6e51ebfdd290\mecha_76.py
+2026-03-16T17:20:11+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\753b4681-a9b4-4883-99c7-6e51ebfdd290\mecha_76.py
+2026-03-16T17:20:12+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:23:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:23:03+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c974d88e-e9e5-4dbf-b18d-24a41d55560d\mecha_76.py
+2026-03-16T17:23:22+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c974d88e-e9e5-4dbf-b18d-24a41d55560d\mecha_76.py
+2026-03-16T17:23:24+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:23:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:24:01+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\25b6043a-b949-423b-b5c9-a22a999db94d\mecha_76.py
+2026-03-16T17:24:17+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\25b6043a-b949-423b-b5c9-a22a999db94d\mecha_76.py Ошибка: [Errno 13] Permission denied: 'C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR4_Dubov_RPA_UI_Problem2_var11\\resource\\conference_participants_extended.csv'
+2026-03-16T17:24:17+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 13] Permission denied: 'C:\\\\Users\\\\dubov\\\\OneDrive\\\\Рабочий стол\\\\PR4_Dubov_RPA_UI_Problem2_var11\\\\resource\\\\conference_participants_extended.csv'"]
+2026-03-16T17:24:22+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:24:36+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:24:39+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\45837ceb-6e0b-413c-aaee-ddb1c4ecf7b7\mecha_76.py
+2026-03-16T17:24:56+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\45837ceb-6e0b-413c-aaee-ddb1c4ecf7b7\mecha_76.py
+2026-03-16T17:24:57+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:25:25+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:25:28+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\803f62b6-17ac-4bf7-9cb6-a2e72b99e39f\mecha_76.py
+2026-03-16T17:25:47+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\803f62b6-17ac-4bf7-9cb6-a2e72b99e39f\mecha_76.py
+2026-03-16T17:25:48+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:32:45+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:32:47+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\3c3cff7a-bb0e-479e-a648-d017427a15c7\mecha_76.py
+2026-03-16T17:32:50+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\3c3cff7a-bb0e-479e-a648-d017427a15c7\mecha_76.py
+2026-03-16T17:32:51+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:32:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:32:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\982bd8d6-3966-4656-b8ed-b2812fc1ab50\mecha_76.py
+2026-03-16T17:33:21+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\982bd8d6-3966-4656-b8ed-b2812fc1ab50\mecha_76.py
+2026-03-16T17:33:22+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:33:30+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:33:32+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\064979cd-8403-4ee7-9832-be7f65010bf6\mecha_76.py
+2026-03-16T17:33:49+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\064979cd-8403-4ee7-9832-be7f65010bf6\mecha_76.py
+2026-03-16T17:33:50+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:34:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:34:13+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c1ef059a-3033-4323-9e85-15d2be3cc0c0\mecha_76.py
+2026-03-16T17:34:31+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c1ef059a-3033-4323-9e85-15d2be3cc0c0\mecha_76.py
+2026-03-16T17:34:32+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:34:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:35:00+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\a080c94a-75e9-4f90-94e2-c59e4be25b79\mecha_76.py
+2026-03-16T17:35:14+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\a080c94a-75e9-4f90-94e2-c59e4be25b79\mecha_76.py
+2026-03-16T17:35:15+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:35:36+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:35:39+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\2a0ce8b2-6f4e-4cdb-94ae-92b35e3bb290\mecha_76.py
+2026-03-16T17:35:52+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\2a0ce8b2-6f4e-4cdb-94ae-92b35e3bb290\mecha_76.py
+2026-03-16T17:35:53+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:36:09+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:36:11+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\83cb7644-02f3-4d70-b596-4d1932fed67d\mecha_76.py
+2026-03-16T17:36:26+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\83cb7644-02f3-4d70-b596-4d1932fed67d\mecha_76.py
+2026-03-16T17:36:28+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:37:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:37:59+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\aa457087-9f60-4922-b1e1-847445642f90\mecha_76.py
+2026-03-16T17:38:18+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\aa457087-9f60-4922-b1e1-847445642f90\mecha_76.py
+2026-03-16T17:38:20+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:38:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:38:36+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\24799df1-4beb-4392-a5db-31741b5cb8d8\mecha_76.py
+2026-03-16T17:38:51+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\24799df1-4beb-4392-a5db-31741b5cb8d8\mecha_76.py
+2026-03-16T17:38:53+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:43:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:43:41+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\8b7a4d40-e871-478f-a900-7fdea2d9cd0f\mecha_76.py
+2026-03-16T17:43:46+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\8b7a4d40-e871-478f-a900-7fdea2d9cd0f\mecha_76.py Ошибка: [Errno 13] Permission denied: 'C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR4_Dubov_RPA_UI_Problem2_var11\\resource\\conference_participants_extended.csv'
+2026-03-16T17:43:46+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 13] Permission denied: 'C:\\\\Users\\\\dubov\\\\OneDrive\\\\Рабочий стол\\\\PR4_Dubov_RPA_UI_Problem2_var11\\\\resource\\\\conference_participants_extended.csv'"]
+2026-03-16T17:43:48+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:44:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:44:11+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\583e46b8-97d1-4dd3-9348-6389a636b383\mecha_76.py
+2026-03-16T17:44:26+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\583e46b8-97d1-4dd3-9348-6389a636b383\mecha_76.py Ошибка: 'participant_name'
+2026-03-16T17:44:26+0300 Окно выполнения: Процесс 1: ERROR:  ["'participant_name'"]
+2026-03-16T17:44:27+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:45:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:45:37+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\5e041d7d-6e3e-41e0-9d39-249a66a9658c\mecha_76.py
+2026-03-16T17:45:53+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\5e041d7d-6e3e-41e0-9d39-249a66a9658c\mecha_76.py Ошибка: [Errno 13] Permission denied: 'C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR4_Dubov_RPA_UI_Problem2_var11\\resource\\conference_participants_extended.csv'
+2026-03-16T17:45:53+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 13] Permission denied: 'C:\\\\Users\\\\dubov\\\\OneDrive\\\\Рабочий стол\\\\PR4_Dubov_RPA_UI_Problem2_var11\\\\resource\\\\conference_participants_extended.csv'"]
+2026-03-16T17:45:55+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:46:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:46:08+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\a4a5cd5a-e209-48fa-a5d9-ddc4071fb882\mecha_76.py
+2026-03-16T17:46:23+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\a4a5cd5a-e209-48fa-a5d9-ddc4071fb882\mecha_76.py Ошибка: 'participant_name'
+2026-03-16T17:46:23+0300 Окно выполнения: Процесс 1: ERROR:  ["'participant_name'"]
+2026-03-16T17:46:25+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:46:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:46:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c28d6130-d172-479b-a9d3-1cb400c64e1e\mecha_76.py
+2026-03-16T17:47:21+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c28d6130-d172-479b-a9d3-1cb400c64e1e\mecha_76.py Ошибка: [Errno 13] Permission denied: 'C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR4_Dubov_RPA_UI_Problem2_var11\\resource\\conference_participants_extended.csv'
+2026-03-16T17:47:21+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 13] Permission denied: 'C:\\\\Users\\\\dubov\\\\OneDrive\\\\Рабочий стол\\\\PR4_Dubov_RPA_UI_Problem2_var11\\\\resource\\\\conference_participants_extended.csv'"]
+2026-03-16T17:47:23+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:47:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:47:38+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\f0975c63-86ed-4907-984e-f938447114ad\mecha_76.py
+2026-03-16T17:47:52+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\f0975c63-86ed-4907-984e-f938447114ad\mecha_76.py Ошибка: 'participant_name'
+2026-03-16T17:47:52+0300 Окно выполнения: Процесс 1: ERROR:  ["'participant_name'"]
+2026-03-16T17:47:54+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:50:10+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:50:13+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\eab57766-c1bb-42a1-b4a2-fd01e7bda0ce\mecha_76.py
+2026-03-16T17:50:13+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\eab57766-c1bb-42a1-b4a2-fd01e7bda0ce\mecha_76.py Ошибка: name 'organization' is not defined
+2026-03-16T17:50:13+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'organization' is not defined"]
+2026-03-16T17:50:16+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:50:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:50:45+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\d1cc0557-ef13-433a-b6cb-7f84fe1eb08a\mecha_76.py
+2026-03-16T17:50:57+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\d1cc0557-ef13-433a-b6cb-7f84fe1eb08a\mecha_76.py
+2026-03-16T17:50:58+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:51:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:51:02+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\b84b85a4-9a65-4656-a60c-c5961b6c3983\mecha_76.py
+2026-03-16T17:52:35+0300 Cannot read properties of undefined (reading 'match')
+2026-03-16T17:52:35+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:53:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:53:30+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\08ff0ee0-eb6f-4482-ab32-019879db672e\mecha_76.py
+2026-03-16T17:54:40+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:54:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:54:43+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\5c8c5bca-560a-44fa-b0fd-20bc581e2f26\mecha_76.py
+2026-03-16T17:55:02+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\5c8c5bca-560a-44fa-b0fd-20bc581e2f26\mecha_76.py
+2026-03-16T17:55:03+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:55:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:55:23+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c7fd3cff-682e-4e87-acce-287b38f5b6af\mecha_76.py
+2026-03-16T17:55:39+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c7fd3cff-682e-4e87-acce-287b38f5b6af\mecha_76.py Ошибка: 'presentation_topic'
+2026-03-16T17:55:39+0300 Окно выполнения: Процесс 1: ERROR:  ["'presentation_topic'"]
+2026-03-16T17:55:42+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:57:41+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:57:44+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\906943e9-f50f-4e58-8bc6-189141228a63\mecha_76.py
+2026-03-16T17:57:56+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\906943e9-f50f-4e58-8bc6-189141228a63\mecha_76.py Ошибка: 'presentation_topic'
+2026-03-16T17:57:56+0300 Окно выполнения: Процесс 1: ERROR:  ["'presentation_topic'"]
+2026-03-16T17:58:00+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:58:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T17:58:11+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\1863af94-d8c7-463c-bdcc-c11b440a4f5a\mecha_76.py
+2026-03-16T17:58:34+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\1863af94-d8c7-463c-bdcc-c11b440a4f5a\mecha_76.py
+2026-03-16T17:58:35+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T18:01:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T18:01:49+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c1425f2f-7121-404e-b87b-58b93b6292d4\mecha_76.py
+2026-03-16T18:02:05+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\c1425f2f-7121-404e-b87b-58b93b6292d4\mecha_76.py
+2026-03-16T18:02:06+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T18:13:43+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-16T18:13:45+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\5b8b9e1e-455c-42e9-bb74-7605196574a1\mecha_76.py
+2026-03-16T18:21:27+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\5b8b9e1e-455c-42e9-bb74-7605196574a1\mecha_76.py
+2026-03-16T18:21:28+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json

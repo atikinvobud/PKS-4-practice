@@ -1,0 +1,35 @@
+2026-03-08T00:16:06+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\97b909c5-87ec-4a15-9fc8-6f5ee16a4eba\mecha_76.py
+2026-03-08T00:16:33+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\97b909c5-87ec-4a15-9fc8-6f5ee16a4eba\mecha_76.py
+2026-03-08T00:18:16+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\8d5796fc-7324-468a-aa6a-f29281c655bc\mecha_76.py
+2026-03-08T00:18:29+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\8d5796fc-7324-468a-aa6a-f29281c655bc\mecha_76.py
+2026-03-08T00:20:00+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\67fe6079-4462-4eff-8e14-27852aa967b5\mecha_76.py
+2026-03-08T00:20:35+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\b8093214-f5c4-4d5f-8ff6-44ad0cda3531\mecha_76.py
+2026-03-08T00:20:41+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\b8093214-f5c4-4d5f-8ff6-44ad0cda3531\mecha_76.py
+2026-03-08T00:22:04+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\ca798522-2827-4eb5-9060-b43211b4457c\mecha_76.py
+2026-03-08T00:22:37+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\ca798522-2827-4eb5-9060-b43211b4457c\mecha_76.py
+2026-03-08T00:22:39+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\0630f039-2fae-4b8d-a3e7-8d97ee49463b\mecha_76.py
+2026-03-08T00:22:51+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\0630f039-2fae-4b8d-a3e7-8d97ee49463b\mecha_76.py
+2026-03-08T00:24:25+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\d7e46125-561e-4956-ba25-66121e297fde\mecha_76.py
+2026-03-08T00:24:29+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\d7e46125-561e-4956-ba25-66121e297fde\mecha_76.py
+2026-03-08T00:24:56+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\2e7c6097-472b-44d1-86be-db0c681dbe9e\mecha_76.py
+2026-03-08T00:25:12+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\2e7c6097-472b-44d1-86be-db0c681dbe9e\mecha_76.py Ошибка: 'NoneType' object is not subscriptable
+2026-03-08T00:25:28+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\a0f7db4c-ebda-4c8b-a2e2-e6eb1bacd303\mecha_76.py
+2026-03-08T00:25:39+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\a0f7db4c-ebda-4c8b-a2e2-e6eb1bacd303\mecha_76.py Ошибка: 'NoneType' object is not subscriptable
+2026-03-08T00:33:57+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\481b6bfe-1c44-4f6b-ae06-bc65f66b90be\mecha_76.py
+2026-03-08T00:34:01+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\481b6bfe-1c44-4f6b-ae06-bc65f66b90be\mecha_76.py
+2026-03-08T00:34:07+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\ab4671f3-cf77-41b9-bcac-708bc036eb78\mecha_76.py
+2026-03-08T00:34:13+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\ab4671f3-cf77-41b9-bcac-708bc036eb78\mecha_76.py
+2026-03-08T00:34:31+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\b1b06da8-17d0-49d4-8fcb-a8551f0a5bba\mecha_76.py
+2026-03-08T00:34:55+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\b1b06da8-17d0-49d4-8fcb-a8551f0a5bba\mecha_76.py
+2026-03-08T00:39:51+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\524bf891-4c94-4c5e-8deb-1a2a390129ec\mecha_76.py
+2026-03-08T00:40:02+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\524bf891-4c94-4c5e-8deb-1a2a390129ec\mecha_76.py
+2026-03-08T00:41:41+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\01ae4aad-685f-4388-b17f-5a192e14f2b4\mecha_76.py
+2026-03-08T00:41:49+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\01ae4aad-685f-4388-b17f-5a192e14f2b4\mecha_76.py
+2026-03-08T00:50:54+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\4eede002-a60f-43c0-925e-5d2496aadaa7\mecha_76.py
+2026-03-08T00:51:00+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\4eede002-a60f-43c0-925e-5d2496aadaa7\mecha_76.py
+2026-03-08T00:51:41+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\ec64edc5-5551-46c4-a69c-0f0f4a3bbf58\mecha_76.py
+2026-03-08T00:51:52+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\ec64edc5-5551-46c4-a69c-0f0f4a3bbf58\mecha_76.py
+2026-03-08T00:52:13+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\7b52c394-323c-4747-8f46-580f3aa478ce\mecha_76.py
+2026-03-08T00:52:22+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\7b52c394-323c-4747-8f46-580f3aa478ce\mecha_76.py
+2026-03-08T00:58:43+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\f28dbe9b-df27-419d-9450-73f44fc677ef\mecha_76.py
+2026-03-08T00:58:51+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\resource\f28dbe9b-df27-419d-9450-73f44fc677ef\mecha_76.py

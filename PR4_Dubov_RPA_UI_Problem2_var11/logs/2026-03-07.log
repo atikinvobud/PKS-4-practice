@@ -1,0 +1,39 @@
+2026-03-08T00:16:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:16:33+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:18:15+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:18:30+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:19:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:20:33+0300 Cannot read properties of undefined (reading 'match')
+2026-03-08T00:20:33+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:20:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:20:41+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:22:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:22:37+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:22:38+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:22:52+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:24:23+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:24:30+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:24:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:25:12+0300 Окно выполнения: Процесс 1: ERROR:  ["'NoneType' object is not subscriptable"]
+2026-03-08T00:25:18+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:25:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:25:39+0300 Окно выполнения: Процесс 1: ERROR:  ["'NoneType' object is not subscriptable"]
+2026-03-08T00:25:46+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:33:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:34:02+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:34:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:34:14+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:34:30+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:34:56+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:39:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:40:02+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:41:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:41:49+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:50:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:51:01+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:51:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:51:52+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:52:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:52:22+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:58:41+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
+2026-03-08T00:58:52+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR4_Dubov_RPA_UI_Problem2_var11\process\Процесс 1.json
